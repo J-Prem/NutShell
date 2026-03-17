@@ -49,4 +49,4 @@ NutShell is an open-source article summarizer that transforms lengthy articles i
 
 ## 📜 License
 
-Distributed under the MIT License. See `LICENSE` for more information.
+Distributed under the MIT License. See `LICENSE` for more information.# NutShell
